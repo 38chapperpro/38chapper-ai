@@ -1,0 +1,2 @@
+# 38chapper-ai
+Trading 
